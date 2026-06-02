@@ -1,0 +1,110 @@
+graph TD
+  subgraph BC_1 [Fault Tolerance Kernel]
+    core[resilience4j-core]
+    cb[resilience4j-circuitbreaker]
+    rl[resilience4j-ratelimiter]
+    retry[resilience4j-retry]
+    bh[resilience4j-bulkhead]
+    tl[resilience4j-timelimiter]
+    cache[resilience4j-cache]
+  end
+
+  subgraph BC_2 [Observability]
+    metrics[resilience4j-metrics]
+    micrometer[resilience4j-micrometer]
+  end
+
+  subgraph BC_3 [Framework Integration]
+    common[resilience4j-framework-common]
+    spring6[resilience4j-spring6]
+    sb3[resilience4j-spring-boot3]
+    sb4[resilience4j-spring-boot4]
+    micronaut[resilience4j-micronaut]
+  end
+
+  subgraph BC_4 [Reactive Integration]
+    reactor[resilience4j-reactor]
+    rx2[resilience4j-rxjava2]
+    rx3[resilience4j-rxjava3]
+    kotlin[resilience4j-kotlin]
+  end
+
+  subgraph BC_5 [Third-Party Adapters]
+    feign[resilience4j-feign]
+    vavr[resilience4j-vavr]
+    anno[resilience4j-annotations]
+    bom[resilience4j-bom]
+  end
+
+  cb --> core
+  rl --> core
+  retry --> core
+  bh --> core
+  tl --> core
+  cache --> core
+
+  metrics --> core
+  metrics --> cb
+  metrics --> rl
+  metrics --> retry
+  metrics --> bh
+  metrics --> tl
+  metrics --> cache
+
+  micrometer --> core
+  micrometer --> cb
+  micrometer --> rl
+  micrometer --> retry
+  micrometer --> bh
+  micrometer --> tl
+  micrometer --> cache
+
+  common --> core
+  common --> cb
+  common --> rl
+  common --> retry
+  common --> bh
+  common --> tl
+  common --> cache
+  common --> micrometer
+
+  spring6 --> common
+  spring6 --> micrometer
+
+  sb3 --> spring6
+  sb3 --> micrometer
+  sb3 --> reactor
+  sb3 --> rx2
+  sb3 --> rx3
+
+  sb4 --> spring6
+  sb4 --> micrometer
+  sb4 --> reactor
+
+  micronaut --> common
+  micronaut --> micrometer
+
+  feign --> core
+  feign --> cb
+  feign --> rl
+  feign --> retry
+  feign --> bh
+  feign --> tl
+
+  reactor --> core
+  rx2 --> core
+  rx3 --> core
+
+  kotlin --> core
+  kotlin --> cb
+  kotlin --> rl
+  kotlin --> retry
+  kotlin --> bh
+  kotlin --> tl
+
+  vavr --> core
+  vavr --> cb
+  vavr --> rl
+  vavr --> retry
+  vavr --> bh
+  vavr --> tl
