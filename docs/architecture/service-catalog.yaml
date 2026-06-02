@@ -1,0 +1,7 @@
+# Proposed microservices — refine with domain analyst output
+services:
+  - name: example-service
+    path: services/example-service
+    apis: []
+    data_ownership: TBD
+    rationale: Placeholder until analyst catalog is merged
