@@ -1,0 +1,15 @@
+version: "1.0"
+repo_url: https://github.com/sks/resilience4j
+split_strategy: ddd
+language: java
+build_tool: gradle
+services:
+  - {name: resilience-core-svc, repo_path: services/resilience-core/, bounded_context: shared-kernel, coupling_risk: high, extraction_phase: 1}
+  - {name: circuitbreaker-svc, repo_path: services/circuitbreaker/, bounded_context: fault-tolerance-patterns, coupling_risk: medium, extraction_phase: 2}
+  - {name: ratelimiter-svc, repo_path: services/ratelimiter/, bounded_context: fault-tolerance-patterns, coupling_risk: medium, extraction_phase: 2}
+  - {name: retry-svc, repo_path: services/retry/, bounded_context: fault-tolerance-patterns, coupling_risk: medium, extraction_phase: 2}
+  - {name: bulkhead-svc, repo_path: services/bulkhead/, bounded_context: fault-tolerance-patterns, coupling_risk: medium, extraction_phase: 2}
+  - {name: timelimiter-svc, repo_path: services/timelimiter/, bounded_context: fault-tolerance-patterns, coupling_risk: low, extraction_phase: 2}
+  - {name: observability-svc, repo_path: services/observability/, bounded_context: observability, coupling_risk: medium, extraction_phase: 3}
+  - {name: spring-integration-svc, repo_path: services/spring-integration/, bounded_context: framework-integrations, coupling_risk: low, extraction_phase: 4}
+  - {name: reactive-adapters-svc, repo_path: services/reactive-adapters/, bounded_context: reactive-adapters, coupling_risk: low, extraction_phase: 4}
