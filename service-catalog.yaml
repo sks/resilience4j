@@ -1,0 +1,133 @@
+services:
+  - name: resilience-core-service
+    repo_path: services/resilience-core-service
+    apis:
+      - io.github.resilience4j.core.*
+    data_ownership: Core resilience logic and registry management.
+    team_topology_note: Platform Team
+    rationale: Central core modules including annotations, circular buffer, and common utilities.
+    test_strategy:
+      framework: JUnit 5
+      coverage_target: 90
+      migration_order: 1
+      confidence_gate: unit-tests
+
+  - name: circuit-breaker-service
+    repo_path: services/circuit-breaker-service
+    apis:
+      - io.github.resilience4j.circuitbreaker.*
+    data_ownership: Circuit breaker state and configuration.
+    team_topology_note: Resilience Team
+    rationale: Dedicated service for the Circuit Breaker pattern implementation.
+    test_strategy:
+      framework: JUnit 5
+      coverage_target: 85
+      migration_order: 2
+      confidence_gate: unit-tests
+
+  - name: rate-limiter-service
+    repo_path: services/rate-limiter-service
+    apis:
+      - io.github.resilience4j.ratelimiter.*
+    data_ownership: Rate limiting logic and permit management.
+    team_topology_note: Resilience Team
+    rationale: Dedicated service for Rate Limiting pattern implementation.
+    test_strategy:
+      framework: JUnit 5
+      coverage_target: 85
+      migration_order: 3
+      confidence_gate: unit-tests
+
+  - name: retry-service
+    repo_path: services/retry-service
+    apis:
+      - io.github.resilience4j.retry.*
+    data_ownership: Retry logic and backoff policies.
+    team_topology_note: Resilience Team
+    rationale: Dedicated service for Retry pattern implementation.
+    test_strategy:
+      framework: JUnit 5
+      coverage_target: 85
+      migration_order: 4
+      confidence_gate: unit-tests
+
+  - name: bulkhead-service
+    repo_path: services/bulkhead-service
+    apis:
+      - io.github.resilience4j.bulkhead.*
+    data_ownership: Bulkhead isolation logic.
+    team_topology_note: Resilience Team
+    rationale: Dedicated service for Bulkhead pattern implementation.
+    test_strategy:
+      framework: JUnit 5
+      coverage_target: 85
+      migration_order: 5
+      confidence_gate: unit-tests
+
+  - name: time-limiter-service
+    repo_path: services/time-limiter-service
+    apis:
+      - io.github.resilience4j.timelimiter.*
+    data_ownership: Timeout management.
+    team_topology_note: Resilience Team
+    rationale: Dedicated service for Time Limiter pattern implementation.
+    test_strategy:
+      framework: JUnit 5
+      coverage_target: 85
+      migration_order: 6
+      confidence_gate: unit-tests
+
+  - name: cache-service
+    repo_path: services/cache-service
+    apis:
+      - io.github.resilience4j.cache.*
+    data_ownership: Cache decoration logic.
+    team_topology_note: Resilience Team
+    rationale: Dedicated service for Caching pattern implementation.
+    test_strategy:
+      framework: JUnit 5
+      coverage_target: 85
+      migration_order: 7
+      confidence_gate: unit-tests
+
+  - name: spring-integration-service
+    repo_path: services/spring-integration-service
+    apis:
+      - io.github.resilience4j.spring.*
+      - io.github.resilience4j.micronaut.*
+    data_ownership: Framework-specific configurations.
+    team_topology_note: Integration Team
+    rationale: Consolidated service for Spring Boot and Micronaut integrations.
+    test_strategy:
+      framework: Spring Test
+      coverage_target: 80
+      migration_order: 8
+      confidence_gate: integration-tests
+
+  - name: reactive-integration-service
+    repo_path: services/reactive-integration-service
+    apis:
+      - io.github.resilience4j.reactor.*
+      - io.github.resilience4j.rxjava.*
+    data_ownership: Reactive stream decorators.
+    team_topology_note: Integration Team
+    rationale: Consolidated service for Project Reactor and RxJava support.
+    test_strategy:
+      framework: JUnit 5
+      coverage_target: 80
+      migration_order: 9
+      confidence_gate: unit-tests
+
+  - name: observability-service
+    repo_path: services/observability-service
+    apis:
+      - io.github.resilience4j.micrometer.*
+      - io.github.resilience4j.metrics.*
+    data_ownership: Monitoring and metrics export.
+    team_topology_note: Observability Team
+    rationale: Dedicated service for metrics collection and observability integrations.
+    test_strategy:
+      framework: JUnit 5
+      coverage_target: 80
+      migration_order: 10
+      confidence_gate: unit-tests
