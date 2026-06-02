@@ -1,0 +1,16 @@
+flowchart TD
+  subgraph BC1["BC-1 Core"]
+    CORE[resilience4j-core]
+    ANNOT[resilience4j-annotations]
+  end
+  subgraph BC2["BC-2 Patterns"]
+    CB[circuitbreaker]
+    RT[retry]
+    RL[ratelimiter]
+  end
+  subgraph BC5["BC-5 Framework"]
+    FC[framework-common]
+    SB[spring-boot3/4]
+  end
+  CORE --> CB & RT & RL
+  CB & RT & RL --> FC --> SB

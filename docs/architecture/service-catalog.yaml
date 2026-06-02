@@ -1,0 +1,53 @@
+# Proposed library extraction units — resilience4j split plan
+services:
+  - name: resilience4j-core-lib
+    path: resilience4j-core
+    modules:
+      - resilience4j-core
+      - resilience4j-circularbuffer
+      - resilience4j-consumer
+    rationale: Shared kernel; extract first with stable SPI. Add unit tests for resilience4j-annotations before cut.
+  - name: resilience4j-patterns-lib
+    path: resilience4j-circuitbreaker
+    modules:
+      - resilience4j-circuitbreaker
+      - resilience4j-retry
+      - resilience4j-ratelimiter
+      - resilience4j-bulkhead
+      - resilience4j-timelimiter
+      - resilience4j-cache
+      - resilience4j-hedge
+    rationale: Pattern modules share lifecycle; publish as separate Maven coordinates under one repo.
+  - name: resilience4j-observability-lib
+    path: resilience4j-micrometer
+    modules:
+      - resilience4j-metrics
+      - resilience4j-micrometer
+    rationale: Metrics backends evolve independently; depends on core + patterns.
+  - name: resilience4j-reactive-adapters-lib
+    path: resilience4j-reactor
+    modules:
+      - resilience4j-rxjava2
+      - resilience4j-rxjava3
+      - resilience4j-reactor
+      - resilience4j-kotlin
+      - resilience4j-vavr
+    rationale: Optional adapters; rxjava2 can be deprecated on its own cadence.
+  - name: resilience4j-spring-integration
+    path: resilience4j-spring6
+    modules:
+      - resilience4j-framework-common
+      - resilience4j-spring6
+      - resilience4j-commons-configuration
+    rationale: Spring 6 (non-Boot) AOP integration.
+  - name: resilience4j-spring-boot-starter
+    path: resilience4j-spring-boot3
+    modules:
+      - resilience4j-spring-boot3
+      - resilience4j-spring-boot4
+    rationale: Boot 3 and Boot 4 autoconfigure starters as separate artifacts.
+  - name: resilience4j-feign-integration
+    path: resilience4j-feign
+    modules:
+      - resilience4j-feign
+    rationale: Feign decoupled from Spring Boot release train.

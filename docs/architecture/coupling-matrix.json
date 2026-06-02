@@ -1,0 +1,253 @@
+{
+  "repo_root": "/tmp/r4j-test",
+  "languages": [
+    "java"
+  ],
+  "modules": [
+    {
+      "path": "resilience4j-test",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-core",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-ratelimiter",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-cache",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-retry",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-circuitbreaker",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-bulkhead",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-hedge",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-all",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-circularbuffer",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-metrics",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-consumer",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-annotations",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-spring6",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-spring-boot3",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-spring-boot4",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-feign",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-timelimiter",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-rxjava2",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-rxjava3",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-reactor",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-micrometer",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-bom",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-framework-common",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-kotlin",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-vavr",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-micronaut",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-micronaut-annotation",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-commons-configuration",
+      "language": "java",
+      "inbound_edges": 0,
+      "outbound_edges": 0
+    }
+  ],
+  "shared_libraries": [],
+  "api_surfaces": [],
+  "ci_deploy_units": [
+    {
+      "path": "/tmp/r4j-test/.github/workflows/on-release-tag.yml",
+      "kind": "github_workflow"
+    },
+    {
+      "path": "/tmp/r4j-test/.github/workflows/gradle-build.yml",
+      "kind": "github_workflow"
+    }
+  ],
+  "test_inventory": {
+    "go": null,
+    "java": {
+      "build_tool": "gradle",
+      "java_version_required": "17",
+      "junit_detected": true,
+      "surefire_configured": true,
+      "test_src_dirs": [
+        "resilience4j-commons-configuration/src/test/java",
+        "resilience4j-vavr/src/test/java",
+        "resilience4j-rxjava2/src/test/java",
+        "resilience4j-ratelimiter/src/test/java",
+        "resilience4j-rxjava3/src/test/java",
+        "resilience4j-metrics/src/test/java",
+        "resilience4j-feign/src/test/java",
+        "resilience4j-micrometer/src/test/java",
+        "resilience4j-all/src/test/java",
+        "resilience4j-timelimiter/src/test/java",
+        "resilience4j-core/src/test/java",
+        "resilience4j-hedge/src/test/java",
+        "resilience4j-circularbuffer/src/test/java",
+        "resilience4j-retry/src/test/java",
+        "resilience4j-cache/src/test/java",
+        "resilience4j-spring-boot4/src/test/java",
+        "resilience4j-spring-boot3/src/test/java",
+        "resilience4j-kotlin/src/test/kotlin",
+        "resilience4j-consumer/src/test/java",
+        "resilience4j-framework-common/src/test/java",
+        "resilience4j-circuitbreaker/src/test/java",
+        "resilience4j-spring6/src/test/java",
+        "resilience4j-reactor/src/test/java",
+        "resilience4j-bulkhead/src/test/java"
+      ],
+      "test_java_count": 407,
+      "recommended_command": "./gradlew test",
+      "unit_vs_integration": "prefer JUnit 5 unit tests in src/test; use Testcontainers only at module boundaries"
+    },
+    "typescript": null
+  },
+  "test_frameworks": [
+    "gradle_test",
+    "junit5",
+    "maven_surefire"
+  ],
+  "packages_without_tests": [],
+  "test_confidence_score": 0.6,
+  "cloud_entitlements": {
+    "scan_status": "ok",
+    "cce_version": "0.0.3",
+    "files_scanned": 1434,
+    "entitlements_truncated": false,
+    "entitlements_total": 0,
+    "entitlements": [],
+    "summary": {
+      "total_entitlements": 0,
+      "by_provider": {}
+    }
+  },
+  "script_pack_version": "20260602.13"
+}
