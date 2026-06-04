@@ -1,0 +1,408 @@
+{
+  "modules": [
+    {
+      "path": "resilience4j-test",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-core"
+      ],
+      "inbound_edges": 14,
+      "outbound_edges": 1
+    },
+    {
+      "path": "resilience4j-core",
+      "language": "java",
+      "depends_on": [],
+      "inbound_edges": 11,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-ratelimiter",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-core"
+      ],
+      "inbound_edges": 13,
+      "outbound_edges": 1
+    },
+    {
+      "path": "resilience4j-cache",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-core",
+        "resilience4j-rxjava2"
+      ],
+      "inbound_edges": 3,
+      "outbound_edges": 2
+    },
+    {
+      "path": "resilience4j-retry",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-core",
+        "resilience4j-test"
+      ],
+      "inbound_edges": 12,
+      "outbound_edges": 2
+    },
+    {
+      "path": "resilience4j-circuitbreaker",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-core",
+        "resilience4j-test"
+      ],
+      "inbound_edges": 14,
+      "outbound_edges": 2
+    },
+    {
+      "path": "resilience4j-bulkhead",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-core",
+        "resilience4j-test"
+      ],
+      "inbound_edges": 12,
+      "outbound_edges": 2
+    },
+    {
+      "path": "resilience4j-hedge",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-core",
+        "resilience4j-test"
+      ],
+      "inbound_edges": 0,
+      "outbound_edges": 2
+    },
+    {
+      "path": "resilience4j-all",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-bulkhead",
+        "resilience4j-cache",
+        "resilience4j-circuitbreaker",
+        "resilience4j-micrometer",
+        "resilience4j-ratelimiter",
+        "resilience4j-retry",
+        "resilience4j-test",
+        "resilience4j-timelimiter"
+      ],
+      "inbound_edges": 1,
+      "outbound_edges": 8
+    },
+    {
+      "path": "resilience4j-circularbuffer",
+      "language": "java",
+      "depends_on": [],
+      "inbound_edges": 2,
+      "outbound_edges": 0
+    },
+    {
+      "path": "resilience4j-metrics",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-bulkhead",
+        "resilience4j-circuitbreaker",
+        "resilience4j-ratelimiter",
+        "resilience4j-retry",
+        "resilience4j-test",
+        "resilience4j-timelimiter"
+      ],
+      "inbound_edges": 3,
+      "outbound_edges": 6
+    },
+    {
+      "path": "resilience4j-consumer",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-circuitbreaker",
+        "resilience4j-circularbuffer",
+        "resilience4j-core"
+      ],
+      "inbound_edges": 3,
+      "outbound_edges": 3
+    },
+    {
+      "path": "resilience4j-annotations",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-circuitbreaker",
+        "resilience4j-ratelimiter"
+      ],
+      "inbound_edges": 4,
+      "outbound_edges": 2
+    },
+    {
+      "path": "resilience4j-spring6",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-annotations",
+        "resilience4j-consumer",
+        "resilience4j-framework-common",
+        "resilience4j-metrics",
+        "resilience4j-micrometer",
+        "resilience4j-reactor",
+        "resilience4j-rxjava2",
+        "resilience4j-rxjava3"
+      ],
+      "inbound_edges": 3,
+      "outbound_edges": 8
+    },
+    {
+      "path": "resilience4j-spring-boot3",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-micrometer",
+        "resilience4j-reactor",
+        "resilience4j-rxjava2",
+        "resilience4j-rxjava3",
+        "resilience4j-spring6",
+        "resilience4j-test"
+      ],
+      "inbound_edges": 1,
+      "outbound_edges": 6
+    },
+    {
+      "path": "resilience4j-spring-boot4",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-micrometer",
+        "resilience4j-reactor",
+        "resilience4j-rxjava2",
+        "resilience4j-rxjava3",
+        "resilience4j-spring6",
+        "resilience4j-test"
+      ],
+      "inbound_edges": 1,
+      "outbound_edges": 6
+    },
+    {
+      "path": "resilience4j-feign",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-bulkhead",
+        "resilience4j-circuitbreaker",
+        "resilience4j-ratelimiter",
+        "resilience4j-retry"
+      ],
+      "inbound_edges": 1,
+      "outbound_edges": 4
+    },
+    {
+      "path": "resilience4j-timelimiter",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-core"
+      ],
+      "inbound_edges": 10,
+      "outbound_edges": 1
+    },
+    {
+      "path": "resilience4j-rxjava2",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-bulkhead",
+        "resilience4j-circuitbreaker",
+        "resilience4j-micrometer",
+        "resilience4j-ratelimiter",
+        "resilience4j-retry",
+        "resilience4j-test",
+        "resilience4j-timelimiter"
+      ],
+      "inbound_edges": 6,
+      "outbound_edges": 7
+    },
+    {
+      "path": "resilience4j-rxjava3",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-bulkhead",
+        "resilience4j-circuitbreaker",
+        "resilience4j-micrometer",
+        "resilience4j-ratelimiter",
+        "resilience4j-retry",
+        "resilience4j-test",
+        "resilience4j-timelimiter"
+      ],
+      "inbound_edges": 5,
+      "outbound_edges": 7
+    },
+    {
+      "path": "resilience4j-reactor",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-bulkhead",
+        "resilience4j-circuitbreaker",
+        "resilience4j-micrometer",
+        "resilience4j-ratelimiter",
+        "resilience4j-retry",
+        "resilience4j-test",
+        "resilience4j-timelimiter"
+      ],
+      "inbound_edges": 5,
+      "outbound_edges": 7
+    },
+    {
+      "path": "resilience4j-micrometer",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-bulkhead",
+        "resilience4j-circuitbreaker",
+        "resilience4j-ratelimiter",
+        "resilience4j-retry",
+        "resilience4j-test",
+        "resilience4j-timelimiter"
+      ],
+      "inbound_edges": 10,
+      "outbound_edges": 6
+    },
+    {
+      "path": "resilience4j-bom",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-all",
+        "resilience4j-annotations",
+        "resilience4j-bulkhead",
+        "resilience4j-cache",
+        "resilience4j-circuitbreaker",
+        "resilience4j-circularbuffer",
+        "resilience4j-consumer",
+        "resilience4j-core",
+        "resilience4j-feign",
+        "resilience4j-kotlin",
+        "resilience4j-metrics",
+        "resilience4j-micrometer",
+        "resilience4j-ratelimiter",
+        "resilience4j-reactor",
+        "resilience4j-retry",
+        "resilience4j-rxjava2",
+        "resilience4j-rxjava3",
+        "resilience4j-spring-boot3",
+        "resilience4j-spring-boot4",
+        "resilience4j-spring6",
+        "resilience4j-timelimiter",
+        "resilience4j-vavr"
+      ],
+      "inbound_edges": 0,
+      "outbound_edges": 22
+    },
+    {
+      "path": "resilience4j-framework-common",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-bulkhead",
+        "resilience4j-circuitbreaker",
+        "resilience4j-micrometer",
+        "resilience4j-ratelimiter",
+        "resilience4j-retry",
+        "resilience4j-test",
+        "resilience4j-timelimiter"
+      ],
+      "inbound_edges": 3,
+      "outbound_edges": 7
+    },
+    {
+      "path": "resilience4j-kotlin",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-bulkhead",
+        "resilience4j-circuitbreaker",
+        "resilience4j-micrometer",
+        "resilience4j-ratelimiter",
+        "resilience4j-retry",
+        "resilience4j-timelimiter"
+      ],
+      "inbound_edges": 1,
+      "outbound_edges": 6
+    },
+    {
+      "path": "resilience4j-vavr",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-bulkhead",
+        "resilience4j-cache",
+        "resilience4j-circuitbreaker",
+        "resilience4j-metrics",
+        "resilience4j-ratelimiter",
+        "resilience4j-retry",
+        "resilience4j-test"
+      ],
+      "inbound_edges": 1,
+      "outbound_edges": 7
+    },
+    {
+      "path": "resilience4j-micronaut",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-annotations",
+        "resilience4j-bulkhead",
+        "resilience4j-circuitbreaker",
+        "resilience4j-consumer",
+        "resilience4j-core",
+        "resilience4j-framework-common",
+        "resilience4j-micronaut-annotation",
+        "resilience4j-ratelimiter",
+        "resilience4j-reactor",
+        "resilience4j-retry",
+        "resilience4j-rxjava2",
+        "resilience4j-rxjava3",
+        "resilience4j-timelimiter"
+      ],
+      "inbound_edges": 0,
+      "outbound_edges": 13
+    },
+    {
+      "path": "resilience4j-micronaut-annotation",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-annotations"
+      ],
+      "inbound_edges": 1,
+      "outbound_edges": 1
+    },
+    {
+      "path": "resilience4j-commons-configuration",
+      "language": "java",
+      "depends_on": [
+        "resilience4j-framework-common"
+      ],
+      "inbound_edges": 0,
+      "outbound_edges": 1
+    }
+  ],
+  "hub_module": "resilience4j-test",
+  "extraction_order": [
+    "resilience4j-all",
+    "resilience4j-annotations",
+    "resilience4j-bom",
+    "resilience4j-bulkhead",
+    "resilience4j-cache",
+    "resilience4j-circuitbreaker",
+    "resilience4j-circularbuffer",
+    "resilience4j-commons-configuration",
+    "resilience4j-consumer",
+    "resilience4j-core",
+    "resilience4j-feign",
+    "resilience4j-framework-common",
+    "resilience4j-hedge",
+    "resilience4j-kotlin",
+    "resilience4j-metrics",
+    "resilience4j-micrometer",
+    "resilience4j-micronaut",
+    "resilience4j-micronaut-annotation",
+    "resilience4j-ratelimiter",
+    "resilience4j-reactor",
+    "resilience4j-retry",
+    "resilience4j-rxjava2",
+    "resilience4j-rxjava3",
+    "resilience4j-spring-boot3",
+    "resilience4j-spring-boot4",
+    "resilience4j-spring6",
+    "resilience4j-test",
+    "resilience4j-timelimiter",
+    "resilience4j-vavr"
+  ],
+  "module_count": 29,
+  "max_inbound": 14
+}

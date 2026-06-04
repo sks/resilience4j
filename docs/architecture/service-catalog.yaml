@@ -1,0 +1,111 @@
+# Proposed groups — generated from dependency scan
+repo_archetype: mixed
+services:
+- name: resilience4j-test
+ kind: library_module
+ modules: [resilience4j-test]
+ depends_on: ["resilience4j-core"]
+ never_extract: true
+ summary_plain: "Group centered on resilience4j-test (inbound_edges=14)."
+ developer_notes: "Run scoped tests for resilience4j-test before API changes."
+ tech_lead_notes: "Schedule after hub stabilization when never_extract is true."
+ architect_notes: "See coupling-matrix.json for edge evidence."
+- name: resilience4j-circuitbreaker
+ kind: library_module
+ modules: [resilience4j-circuitbreaker]
+ depends_on: ["resilience4j-core","resilience4j-test"]
+ never_extract: true
+ summary_plain: "Group centered on resilience4j-circuitbreaker (inbound_edges=14)."
+ developer_notes: "Run scoped tests for resilience4j-circuitbreaker before API changes."
+ tech_lead_notes: "Schedule after hub stabilization when never_extract is true."
+ architect_notes: "See coupling-matrix.json for edge evidence."
+- name: resilience4j-ratelimiter
+ kind: library_module
+ modules: [resilience4j-ratelimiter]
+ depends_on: ["resilience4j-core"]
+ never_extract: true
+ summary_plain: "Group centered on resilience4j-ratelimiter (inbound_edges=13)."
+ developer_notes: "Run scoped tests for resilience4j-ratelimiter before API changes."
+ tech_lead_notes: "Schedule after hub stabilization when never_extract is true."
+ architect_notes: "See coupling-matrix.json for edge evidence."
+- name: resilience4j-retry
+ kind: library_module
+ modules: [resilience4j-retry]
+ depends_on: ["resilience4j-core","resilience4j-test"]
+ never_extract: true
+ summary_plain: "Group centered on resilience4j-retry (inbound_edges=12)."
+ developer_notes: "Run scoped tests for resilience4j-retry before API changes."
+ tech_lead_notes: "Schedule after hub stabilization when never_extract is true."
+ architect_notes: "See coupling-matrix.json for edge evidence."
+- name: resilience4j-bulkhead
+ kind: library_module
+ modules: [resilience4j-bulkhead]
+ depends_on: ["resilience4j-core","resilience4j-test"]
+ never_extract: true
+ summary_plain: "Group centered on resilience4j-bulkhead (inbound_edges=12)."
+ developer_notes: "Run scoped tests for resilience4j-bulkhead before API changes."
+ tech_lead_notes: "Schedule after hub stabilization when never_extract is true."
+ architect_notes: "See coupling-matrix.json for edge evidence."
+- name: resilience4j-core
+ kind: library_module
+ modules: [resilience4j-core]
+ depends_on: []
+ never_extract: true
+ summary_plain: "Group centered on resilience4j-core (inbound_edges=11)."
+ developer_notes: "Run scoped tests for resilience4j-core before API changes."
+ tech_lead_notes: "Schedule after hub stabilization when never_extract is true."
+ architect_notes: "See coupling-matrix.json for edge evidence."
+- name: resilience4j-timelimiter
+ kind: library_module
+ modules: [resilience4j-timelimiter]
+ depends_on: ["resilience4j-core"]
+ never_extract: true
+ summary_plain: "Group centered on resilience4j-timelimiter (inbound_edges=10)."
+ developer_notes: "Run scoped tests for resilience4j-timelimiter before API changes."
+ tech_lead_notes: "Schedule after hub stabilization when never_extract is true."
+ architect_notes: "See coupling-matrix.json for edge evidence."
+- name: resilience4j-micrometer
+ kind: library_module
+ modules: [resilience4j-micrometer]
+ depends_on: ["resilience4j-bulkhead","resilience4j-circuitbreaker","resilience4j-ratelimiter","resilience4j-retry","resilience4j-test","resilience4j-timelimiter"]
+ never_extract: true
+ summary_plain: "Group centered on resilience4j-micrometer (inbound_edges=10)."
+ developer_notes: "Run scoped tests for resilience4j-micrometer before API changes."
+ tech_lead_notes: "Schedule after hub stabilization when never_extract is true."
+ architect_notes: "See coupling-matrix.json for edge evidence."
+- name: resilience4j-rxjava2
+ kind: library_module
+ modules: [resilience4j-rxjava2]
+ depends_on: ["resilience4j-bulkhead","resilience4j-circuitbreaker","resilience4j-micrometer","resilience4j-ratelimiter","resilience4j-retry","resilience4j-test","resilience4j-timelimiter"]
+ never_extract: true
+ summary_plain: "Group centered on resilience4j-rxjava2 (inbound_edges=6)."
+ developer_notes: "Run scoped tests for resilience4j-rxjava2 before API changes."
+ tech_lead_notes: "Schedule after hub stabilization when never_extract is true."
+ architect_notes: "See coupling-matrix.json for edge evidence."
+- name: resilience4j-rxjava3
+ kind: library_module
+ modules: [resilience4j-rxjava3]
+ depends_on: ["resilience4j-bulkhead","resilience4j-circuitbreaker","resilience4j-micrometer","resilience4j-ratelimiter","resilience4j-retry","resilience4j-test","resilience4j-timelimiter"]
+ never_extract: false
+ summary_plain: "Group centered on resilience4j-rxjava3 (inbound_edges=5)."
+ developer_notes: "Run scoped tests for resilience4j-rxjava3 before API changes."
+ tech_lead_notes: "Schedule after hub stabilization when never_extract is true."
+ architect_notes: "See coupling-matrix.json for edge evidence."
+- name: resilience4j-reactor
+ kind: library_module
+ modules: [resilience4j-reactor]
+ depends_on: ["resilience4j-bulkhead","resilience4j-circuitbreaker","resilience4j-micrometer","resilience4j-ratelimiter","resilience4j-retry","resilience4j-test","resilience4j-timelimiter"]
+ never_extract: false
+ summary_plain: "Group centered on resilience4j-reactor (inbound_edges=5)."
+ developer_notes: "Run scoped tests for resilience4j-reactor before API changes."
+ tech_lead_notes: "Schedule after hub stabilization when never_extract is true."
+ architect_notes: "See coupling-matrix.json for edge evidence."
+- name: resilience4j-annotations
+ kind: library_module
+ modules: [resilience4j-annotations]
+ depends_on: ["resilience4j-circuitbreaker","resilience4j-ratelimiter"]
+ never_extract: false
+ summary_plain: "Group centered on resilience4j-annotations (inbound_edges=4)."
+ developer_notes: "Run scoped tests for resilience4j-annotations before API changes."
+ tech_lead_notes: "Schedule after hub stabilization when never_extract is true."
+ architect_notes: "See coupling-matrix.json for edge evidence."
