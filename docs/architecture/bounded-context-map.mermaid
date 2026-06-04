@@ -1,0 +1,13 @@
+flowchart LR
+ subgraph Monolith
+ Core[Core packages]
+ Shared[Shared libraries]
+ end
+ subgraph Targets
+ S1[Service A]
+ S2[Service B]
+ end
+ Core --> S1
+ Core --> S2
+ Shared -.-> S1
+ Shared -.-> S2
