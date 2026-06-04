@@ -1,0 +1,29 @@
+flowchart TB
+ subgraph hub["Hub: resilience4j-test"]
+ H[resilience4j-test]
+ end
+ resilience4j_core[resilience4j-core]
+ resilience4j_ratelimiter[resilience4j-ratelimiter]
+ resilience4j_cache[resilience4j-cache]
+ resilience4j_retry[resilience4j-retry]
+ resilience4j_circuitbreaker[resilience4j-circuitbreaker]
+ resilience4j_bulkhead[resilience4j-bulkhead]
+ resilience4j_hedge[resilience4j-hedge]
+ resilience4j_all[resilience4j-all]
+ resilience4j_circularbuffer[resilience4j-circularbuffer]
+ resilience4j_metrics[resilience4j-metrics]
+ resilience4j_consumer[resilience4j-consumer]
+ resilience4j_annotations[resilience4j-annotations]
+ resilience4j_spring6[resilience4j-spring6]
+ resilience4j_spring_boot3[resilience4j-spring-boot3]
+ resilience4j_spring_boot4[resilience4j-spring-boot4]
+ resilience4j_feign[resilience4j-feign]
+ resilience4j_timelimiter[resilience4j-timelimiter]
+ resilience4j_rxjava2[resilience4j-rxjava2]
+ resilience4j_rxjava3[resilience4j-rxjava3]
+ resilience4j_reactor[resilience4j-reactor]
+ H --> resilience4j-test
+ H --> resilience4j-core
+ H --> resilience4j-ratelimiter
+ H --> resilience4j-cache
+ H --> resilience4j-retry
